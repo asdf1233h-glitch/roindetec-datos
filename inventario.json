@@ -1,0 +1,34 @@
+{
+  "materiales": [
+    {
+      "nombre": "ESP32 DevKit V1",
+      "cantidad": 12,
+      "categoria": "Placas y Microcontroladores",
+      "datasheet": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+    },
+    {
+      "nombre": "Sensor DHT22",
+      "cantidad": 8,
+      "categoria": "Sensores",
+      "datasheet": ""
+    },
+    {
+      "nombre": "Servomotor SG90",
+      "cantidad": 15,
+      "categoria": "Motores y Actuadores",
+      "datasheet": ""
+    }
+  ],
+  "proyectos": [
+    {
+      "nombre": "Brazo Robótico 4DOF",
+      "descripcion": "Controlado con ESP32 y servomotores.",
+      "pdf": "https://drive.google.com/file/d/TU_LINK_AQUI/view"
+    },
+    {
+      "nombre": "Estación Meteorológica IoT",
+      "descripcion": "Monitoreo de temperatura y humedad.",
+      "pdf": ""
+    }
+  ]
+}
