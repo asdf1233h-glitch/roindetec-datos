@@ -2,27 +2,27 @@
   "materiales": [
     {
       "nombre": "ESP32 DevKit V1",
-      "cantidad": 12,
+      "cantidad": 4,
       "categoria": "Placas y Microcontroladores",
       "datasheet": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
     },
     {
-      "nombre": "Sensor DHT22",
-      "cantidad": 8,
+      "nombre": "Sensor DHT11",
+      "cantidad": 1,
       "categoria": "Sensores",
       "datasheet": ""
     },
     {
-      "nombre": "Servomotor SG90",
-      "cantidad": 15,
+      "nombre": "Rele 5V",
+      "cantidad": 1,
       "categoria": "Motores y Actuadores",
       "datasheet": ""
     }
   ],
   "proyectos": [
     {
-      "nombre": "Brazo Robótico 4DOF",
-      "descripcion": "Controlado con ESP32 y servomotores.",
+      "nombre": "Aplicación de Club de Robotica",
+      "descripcion": "manual informativo de como usar la app.",
       "pdf": "https://drive.google.com/file/d/TU_LINK_AQUI/view"
     },
     {
